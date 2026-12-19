@@ -1,0 +1,8 @@
+{
+  "name": "BLUE HORIZON — THE GHOST FLIGHT",
+  "short_name": "BLUE HORIZON",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#04101f",
+  "theme_color": "#061323"
+}
